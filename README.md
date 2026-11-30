@@ -16,4 +16,4 @@ Technologies
 - Rhymix CMS
 - PHP
 - HTML
-- CSS
+- CSS (Used AI-assisted development to speed up customization.)
